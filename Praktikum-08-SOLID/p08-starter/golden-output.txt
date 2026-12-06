@@ -1,0 +1,64 @@
+L0-persiapan
+
+=== S1 ORD-01 ===
+--- INVOICE ORD-01 ---
+Kirim ke : Sari, Medan
+Kopi Gayo 250g x1 = Rp85.000
+Subtotal : Rp85.000
+Diskon   : Rp0
+Ongkir   : Rp10.000
+Total    : Rp95.000
+Bayar    : E-Wallet
+[SMS] Sari: pesanan ORD-01 sudah dibayar (Rp95.000)
+=== S2 ORD-02 ===
+[SALDO] ORD-02: saldo e-wallet Rp150.000 tidak cukup untuk Rp215.000
+=== S3 ORD-03 ===
+--- INVOICE ORD-03 ---
+Kirim ke : Wati, Bandung
+Tas Anyaman Pandan x1 = Rp150.000
+Kopi Gayo 250g x2 = Rp170.000
+Subtotal : Rp320.000
+Diskon   : Rp16.000
+Ongkir   : Rp20.000
+Total    : Rp324.000
+Bayar    : Kartu Kredit
+[SMS] Wati: pesanan ORD-03 sudah dibayar (Rp324.000)
+=== S4 ORD-04 ===
+[SALDO] ORD-04: saldo e-wallet Rp150.000 tidak cukup untuk Rp238.000
+=== S5 ORD-05 ===
+[INPUT] ORD-05: Metode bayar tidak dikenal: QRIS
+=== S6 ORD-06 ===
+[ERROR] ORD-06: Produk digital tidak punya berat
+
+
+L2
+
+=== S1 ORD-01 ===
+--- INVOICE ORD-01 ---
+Kirim ke : Sari, Medan
+Kopi Gayo 250g x1 = Rp85.000
+Subtotal : Rp85.000
+Diskon   : Rp0
+Ongkir   : Rp10.000
+Total    : Rp95.000
+Bayar    : E-Wallet
+[SMS] Sari: pesanan ORD-01 sudah dibayar (Rp95.000)
+=== S2 ORD-02 ===
+[SALDO] ORD-02: saldo e-wallet Rp150.000 tidak cukup untuk Rp215.000
+=== S3 ORD-03 ===
+--- INVOICE ORD-03 ---
+Kirim ke : Wati, Bandung
+Tas Anyaman Pandan x1 = Rp150.000
+Kopi Gayo 250g x2 = Rp170.000
+Subtotal : Rp320.000
+Diskon   : Rp16.000
+Ongkir   : Rp20.000
+Total    : Rp324.000
+Bayar    : Kartu Kredit
+[SMS] Wati: pesanan ORD-03 sudah dibayar (Rp324.000)
+=== S4 ORD-04 ===
+[SALDO] ORD-04: saldo e-wallet Rp150.000 tidak cukup untuk Rp238.000
+=== S5 ORD-05 ===
+[INPUT] ORD-05: Metode bayar tidak dikenal: QRIS
+=== S6 ORD-06 ===
+[ERROR] ORD-06: Produk digital tidak punya berat
